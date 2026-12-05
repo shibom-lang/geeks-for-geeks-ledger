@@ -1,0 +1,11 @@
+node_modules/
+.DS_Store
+*.bak
+data/*.tmp.json
+
+# Local credentials and customer/transaction data
+config.js
+data/db.json
+.env
+.env.*
+!.env.example
